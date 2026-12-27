@@ -1,0 +1,18 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\Thanh\Documents\Các Thiết Bị Mạch Điện Tử\THICUOIKITH\Op-ampLM358_Negative.net
+Start Time: Wed Dec 16 09:45:40 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.261 seconds.
+
+Files loaded:
+C:\Users\Thanh\Documents\Các Thiết Bị Mạch Điện Tử\THICUOIKITH\Op-ampLM358_Negative.net
+C:\Users\Thanh\Documents\Các Thiết Bị Mạch Điện Tử\THICUOIKITH\LM358.MOD
+

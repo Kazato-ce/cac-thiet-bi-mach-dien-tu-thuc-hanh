@@ -1,0 +1,15 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\Thanh\Documents\Các Thiết Bị Mạch Điện Tử\Lab3\2SC1815CC.net
+Start Time: Wed Oct 21 02:11:44 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.059 seconds.
+
+Files loaded:
+C:\Users\Thanh\Documents\Các Thiết Bị Mạch Điện Tử\Lab3\2SC1815CC.net
+C:\Users\Thanh\AppData\Local\LTspice\lib\cmp\standard.bjt
+

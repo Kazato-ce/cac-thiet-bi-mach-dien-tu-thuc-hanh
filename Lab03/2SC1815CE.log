@@ -1,0 +1,86 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\Thanh\Documents\Các Thiết Bị Mạch Điện Tử\Lab3\2SC1815CE.net
+Start Time: Wed Oct 21 02:03:08 2026
+
+.step freq=100 pot=10000
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=300 pot=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=500 pot=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=1000 pot=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=5000 pot=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=10000 pot=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=15000 pot=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=20000 pot=10000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=100 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=300 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=500 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=1000 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=5000 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=10000 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=15000 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=20000 pot=20000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=100 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=300 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=500 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=1000 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=5000 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=10000 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=15000 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+
+.step freq=20000 pot=30000
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.176 seconds.
+
+Files loaded:
+C:\Users\Thanh\Documents\Các Thiết Bị Mạch Điện Tử\Lab3\2SC1815CE.net
+C:\Users\Thanh\AppData\Local\LTspice\lib\cmp\standard.bjt
+
